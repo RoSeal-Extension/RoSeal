@@ -512,6 +512,8 @@ export type DOMCommunicationInvokeDataTypes = {
 	};
 };
 
+export type ExportDataType = "accounts" | "data";
+
 export type BackgroundCommunicationDataTypes = {
 	fetch: {
 		args: CrossFetchArgs;
@@ -528,6 +530,15 @@ export type BackgroundCommunicationDataTypes = {
 		res: {
 			data: string;
 			reason: DefaultError;
+		};
+	};
+	exportData: {
+		args: {
+			type: ExportDataType;
+		};
+		res: {
+			data: unknown;
+			reason: DefaultError | "InvalidSender";
 		};
 	};
 	listRobloxAccounts: {
