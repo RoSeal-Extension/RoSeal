@@ -10,12 +10,13 @@
 #customize-home-layout-btn {
     float: right;
     display: flex;
-    align-items: center;
+    align-items: start;
+    justify-self: end;
     gap: 4px;
     height: fit-content;
     margin-bottom: 10px;
     // fix stupid ropro's stupidity
-    position: relative;
+    position: fixed;
     z-index: 999;
 
     [data-rosealfe-customizehomesortslayout-hidebutton] & {
