@@ -1,6 +1,7 @@
 .roseal-alert {
     height: fit-content !important;
     z-index: 99999 !important;
+    position: relative;
     &:not(.on) {
         top: -10% !important;
     }
@@ -13,6 +14,7 @@
         .icon-close-white {
             float: right;
             margin-right: 15px;
+            cursor: pointer;
         }
 
         &.alert-info,
